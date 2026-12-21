@@ -7,43 +7,65 @@
 <meta name="description" content="Kim Dung Dang – applied economist working on FDI, regional industrial diversification and economic complexity in Vietnam.">
 <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#ffffff;--text:#1f2328;--muted:#5b6470;--accent:#1d4e89;--line:#e3e6ea;--soft:#f5f7fa}
-@media (prefers-color-scheme: dark){:root{--bg:#16181c;--text:#e6e8eb;--muted:#9aa3ad;--accent:#7fb0eb;--line:#2c3138;--soft:#1e2126}}
+:root{
+--bg:#ffffff; --text:#1f2328; --muted:#5b6470; --accent:#1d4e89; --line:#e3e6ea; --soft:#f5f7fa;
+}
+@media (prefers-color-scheme: dark){
+:root{ --bg:#16181c; --text:#e6e8eb; --muted:#9aa3ad; --accent:#7fb0eb; --line:#2c3138; --soft:#1e2126; }
+}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:70px}
-body{margin:0;background:var(--bg);color:var(--text);font-family:"Source Serif 4",Georgia,serif;font-size:17px;line-height:1.6}
-a{color:var(--accent);text-decoration:none}
+html{scroll-behavior:smooth; scroll-padding-top:70px}
+body{margin:0; background:var(--bg); color:var(--text);
+font-family:"Source Serif 4", Georgia, serif; font-size:17px; line-height:1.6}
+a{color:var(--accent); text-decoration:none}
 a:hover{text-decoration:underline}
-nav{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--line)}
-nav .inner{max-width:900px;margin:0 auto;padding:14px 16px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;font-family:Inter,sans-serif;font-size:15px}
-nav .name{font-weight:600;color:var(--text)}
-nav ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:18px}
+
+nav{position:sticky; top:0; z-index:10; background:var(--bg); border-bottom:1px solid var(--line)}
+nav .inner{max-width:900px; margin:0 auto; padding:14px 16px; display:flex; flex-wrap:wrap;
+justify-content:space-between; align-items:center; gap:8px;
+font-family:Inter, sans-serif; font-size:15px}
+nav .name{font-weight:600; color:var(--text)}
+nav ul{list-style:none; margin:0; padding:0; display:flex; flex-wrap:wrap; gap:18px}
 nav ul a{color:var(--muted)}
-nav ul a:hover{color:var(--accent);text-decoration:none}
-main{max-width:900px;margin:0 auto;padding:0 16px 60px}
+nav ul a:hover{color:var(--accent); text-decoration:none}
+
+main{max-width:900px; margin:0 auto; padding:0 16px 60px}
 section{padding-top:36px}
-h2{font-family:Inter,sans-serif;font-size:22px;font-weight:600;margin:0 0 14px;padding-bottom:6px;border-bottom:2px solid var(--accent);display:inline-block}
-h3{font-family:Inter,sans-serif;font-size:16px;font-weight:600;margin:26px 0 10px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
-.intro{display:flex;gap:32px;align-items:flex-start;padding-top:40px}
-.intro img{width:190px;height:230px;object-fit:cover;border-radius:6px;flex-shrink:0}
+h2{font-family:Inter, sans-serif; font-size:22px; font-weight:600; margin:0 0 14px;
+padding-bottom:6px; border-bottom:2px solid var(--accent); display:inline-block}
+h3{font-family:Inter, sans-serif; font-size:16px; font-weight:600; margin:26px 0 10px; color:var(--muted);
+text-transform:uppercase; letter-spacing:.04em}
+
+.intro{display:flex; gap:32px; align-items:flex-start; padding-top:40px}
+.intro img{width:190px; height:230px; object-fit:cover; border-radius:6px; flex-shrink:0}
 .intro p{margin:0 0 12px}
-.links{font-family:Inter,sans-serif;font-size:15px;display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:6px}
-@media (max-width:640px){.intro{flex-direction:column;align-items:center;gap:18px;padding-top:24px}.intro img{width:160px;height:195px}}
+.links{font-family:Inter, sans-serif; font-size:15px; display:flex; flex-wrap:wrap; gap:8px 18px; margin-top:6px}
+@media (max-width:640px){
+.intro{flex-direction:column; align-items:center; gap:18px; padding-top:24px}
+.intro img{width:160px; height:195px}
+}
+
 .paper{margin:0 0 20px}
 .paper .title{font-weight:600}
-.paper .meta{color:var(--muted);font-size:15.5px}
+.paper .meta{color:var(--muted); font-size:15.5px}
 .paper .venue{font-style:italic}
 details{margin-top:4px}
-summary{display:inline-block;cursor:pointer;font-family:Inter,sans-serif;font-size:13px;color:var(--accent);border:1px solid var(--accent);border-radius:4px;padding:1px 8px;list-style:none;user-select:none}
+summary{display:inline-block; cursor:pointer; font-family:Inter, sans-serif; font-size:13px;
+color:var(--accent); border:1px solid var(--accent); border-radius:4px; padding:1px 8px;
+list-style:none; user-select:none}
 summary::-webkit-details-marker{display:none}
-details[open] summary{background:var(--accent);color:var(--bg)}
-details p{background:var(--soft);border-left:3px solid var(--accent);margin:8px 0 0;padding:10px 14px;font-size:15.5px}
-ul.plain{padding-left:20px;margin:0}
+details[open] summary{background:var(--accent); color:var(--bg)}
+details p{background:var(--soft); border-left:3px solid var(--accent); margin:8px 0 0;
+padding:10px 14px; font-size:15.5px}
+
+ul.plain{padding-left:20px; margin:0}
 ul.plain li{margin-bottom:6px}
-footer{max-width:900px;margin:0 auto;padding:24px 16px;border-top:1px solid var(--line);font-family:Inter,sans-serif;font-size:13px;color:var(--muted)}
+footer{max-width:900px; margin:0 auto; padding:24px 16px; border-top:1px solid var(--line);
+font-family:Inter, sans-serif; font-size:13px; color:var(--muted)}
 </style>
 </head>
 <body>
+
 <nav>
 <div class="inner">
 <a class="name" href="#home">Kim Dung Dang</a>
@@ -55,31 +77,44 @@ footer{max-width:900px;margin:0 auto;padding:24px 16px;border-top:1px solid var(
 </ul>
 </div>
 </nav>
+
 <main>
+
+<!-- ============ HOME ============ -->
 <section id="home" class="intro">
-<img src="profile.jpg" alt="Kim Dung Dang" onerror="this.style.display='none'">
+<img src="anh_the_us_visa.jpg" alt="Kim Dung Dang">
 <div>
 <p>Welcome to my page.</p>
-<p>I am an applied economist working on foreign direct investment, regional industrial diversification and economic complexity, with most of my work set in Vietnam. I also study firm dynamics, exporting and labor markets.</p>
+<p>I am an applied economist working on foreign direct investment, regional industrial diversification and economic complexity, with most of my work set in Vietnam. I also study labor markets, firm dynamics and poverty, using impact evaluation methods.</p>
 <p>I am a Postdoctoral Researcher at the Research Center for Small Businesses Ecosystem, Inha University, Korea, and a Lecturer at the Faculty of Economics, Dong Nai Technology University, Vietnam. I received my PhD in Public Policy from the KDI School of Public Policy and Management in 2024.</p>
 <div class="links">
-<!-- <a href="cv/CV_Dang.pdf">CV</a> -->
+<a href="CV_DANG,%20Thi%20Kim%20Dung_20261117.pdf">CV</a>
 <!-- <a href="GOOGLE_SCHOLAR_LINK">Google Scholar</a> -->
 <a href="https://orcid.org/0009-0009-6841-6620">ORCID</a>
 <a href="mailto:kimdung0302@gmail.com">kimdung0302[at]gmail[dot]com</a>
 </div>
 </div>
 </section>
+
+<!-- ============ RESEARCH ============ -->
 <section id="research">
 <h2>Research</h2>
+
 <h3>Peer-Reviewed Publications</h3>
+
+<div class="paper">
+<div class="title">[3] The Politics of Subjective Well-Being: How Social Capital Operates in Different Regime Types</div>
+<div class="meta"><span class="venue">Politics &amp; Policy</span>, 2026, 54(4): e70167<br>with Nguyen Van Bao and Truong Mai</div>
+</div>
+
 <div class="paper">
 <div class="title"><a href="https://doaj.org/article/cb2976b84ab4432ca24fb35ff86ece31">[2] Exploring the Effects of Foreign Direct Investment and Local Governance on Multidimensional Poverty: Evidence from Vietnam</a></div>
-<div class="meta"><span class="venue">International Review of Economics &amp; Finance</span>, 2026<br>with Nguyen Van Bao</div>
+<div class="meta"><span class="venue">International Review of Economics &amp; Finance</span>, 2026, 104987<br>with Nguyen Van Bao</div>
 <details><summary>Abstract</summary>
 <p>This paper studies how FDI and local governance jointly shape multidimensional, rather than monetary, poverty across Vietnamese provinces. Better local governance, especially in administrative procedures and local-level participation, is associated with lower multidimensional poverty. We find no direct causal effect of FDI on multidimensional poverty; instead, the poverty effects of FDI depend on the quality of local governance.</p>
 </details>
 </div>
+
 <div class="paper">
 <div class="title"><a href="https://ideas.repec.org/a/ris/integr/0918.html">[1] Export Persistence and Productivity in Vietnam: Who Learns?</a></div>
 <div class="meta"><span class="venue">Journal of Economic Integration</span>, 2024, 39(3): 714–749<br>with Nguyen Van Bao, Phan Thi Song Thuong and Ho Thi Kim Thuy</div>
@@ -87,29 +122,48 @@ footer{max-width:900px;margin:0 auto;padding:24px 16px;border-top:1px solid var(
 <p>Using Vietnamese firm-level panel data for 2010–2015, propensity score matching and a staggered difference-in-differences design, we examine whether exporting raises firm productivity and whether the gains depend on export persistence. Learning by exporting appears for both continuous and intermittent exporters, with the gains varying across sectors and ownership types: they are concentrated in manufacturing and wholesale/retail trade and in private firms, and are not found in state-owned enterprises.</p>
 </details>
 </div>
+
 <h3>Working Papers</h3>
+
+<div class="paper">
+<div class="title">When Peers and Neighbours Go Online: How Digitisation Reshapes Commercial Cluster Dynamics in a Large City</div>
+<div class="meta">with Minjin Lee, Siqi Zheng and Bogang Jun<br>MIT Center for Real Estate Research Paper, 2026. <i>Submitted</i></div>
+</div>
+
+<div class="paper">
+<div class="title">From Informal to Formal: Gendered Labor Market Effects of Foreign Direct Investment in Vietnam</div>
+<div class="meta">with Changkeun Lee and Sungho Park<br>KDI School Working Paper No. WP26-13</div>
+</div>
+
 <div class="paper">
 <div class="title">Path Dependence within Path Breaking: Foreign Direct Investment and Regional Industrial Diversification in Vietnam</div>
 <div class="meta">with Changkeun Lee and Bogang Jun<br>Presented at the DRUID Summer Conference 2026, Copenhagen</div>
 </div>
+
 <div class="paper">
 <div class="title">Local or National? Geographic Proximity and Export Spillovers from Foreign Direct Investment in Vietnam</div>
 </div>
+
 <div class="paper">
 <div class="title">Reconfiguration of Foreign Direct Investment: Evidence from the US–China Trade War</div>
 <div class="meta">with Zheng, Changkeun Lee and Bogang Jun</div>
 </div>
+
 <div class="paper">
 <div class="title"><a href="https://ssrn.com/abstract=5076054">Global Investment and Household Labor Supply: Evidence from Samsung's Entry in Vietnam</a></div>
 <div class="meta">with Changkeun Lee and David Sungho Park<br>KDI School Working Paper No. WP2024-19</div>
 </div>
+
 <h3>Work in Progress</h3>
 <ul class="plain">
 <li>Who Does the Minimum Wage Target in Vietnam?</li>
 <li>Economic Complexity and Multidimensional Poverty in Vietnam</li>
 </ul>
+
 <h3>Publications in Vietnamese</h3>
 <ul class="plain">
+<li><a href="https://www.quanlynhanuoc.vn/2026/08/10/gia-hoa-dan-so-va-chuyen-dich-co-cau-xuat-khau-kinh-nghiem-cac-nen-kinh-te-dong-a-va-ham-y-chinh-sach-cho-viet-nam/">Già hoá dân số và chuyển dịch cơ cấu xuất khẩu: Kinh nghiệm các nền kinh tế Đông Á và hàm ý chính sách cho Việt Nam</a>. <i>Tạp chí Quản lý nhà nước</i>, 2026.</li>
+<li><a href="https://www.quanlynhanuoc.vn/2026/08/06/tieu-chuan-moi-truong-trong-chuoi-cung-ung-toan-cau-va-ap-luc-len-doanh-nghiep-viet-nam/">Tiêu chuẩn môi trường trong chuỗi cung ứng toàn cầu và áp lực lên doanh nghiệp Việt Nam</a>. <i>Tạp chí Quản lý nhà nước</i>, 2026. With Nguyen Thi Ngoc Anh.</li>
 <li>Các yếu tố ảnh hưởng đến năng suất ngành công nghiệp chế biến tại vùng kinh tế trọng điểm miền Trung. <i>Tạp chí Khoa học xã hội miền Trung</i>, 2024, 03(84). With Phan Thi Song Thuong, Ho Thi Kim Thuy and Nguyen Van Bao.</li>
 <li>Quy hoạch phát triển logistics tại vùng kinh tế trọng điểm miền Trung: Thực trạng và giải pháp. <i>Proceedings of the International Conference on Local Governance, Digital Transformation and Regional Sustainable Development</i>, 2024, pp. 290–316. With Phan Thi Song Thuong and Ho Thi Kim Thuy.</li>
 <li>Phát triển logistics xanh hướng tới tăng trưởng bền vững. <i>Tạp chí Kinh tế và Dự báo</i>, 2019, No. 19.</li>
@@ -117,45 +171,60 @@ footer{max-width:900px;margin:0 auto;padding:24px 16px;border-top:1px solid var(
 <li>Cơ hội và thách thức thu hút đầu tư nước ngoài vào ngành điện tử Việt Nam khi tham gia Cộng đồng Kinh tế ASEAN. <i>Tạp chí Thị trường Tài chính Tiền tệ</i>, 2016, No. 3+4.</li>
 </ul>
 </section>
+
+<!-- ============ TEACHING ============ -->
 <section id="teaching">
 <h2>Teaching</h2>
+
 <h3>Dong Nai Technology University</h3>
 <ul class="plain">
 <li>Supply Chain Management (MBA)</li>
 <li>Research Methods (MBA)</li>
 <li>Export–Import Operations (Undergraduate)</li>
 </ul>
+
 <h3>Academy of Policy and Development, Vietnam</h3>
 <ul class="plain">
-<li>International Business Transactions (Undergraduate)</li>
-<li>International Payment (Undergraduate)</li>
-<li>International Trade (Undergraduate)</li>
+<li>International Business Transactions (Undergraduate, 2012–2026)</li>
+<li>International Payment (Undergraduate, 2015–2026)</li>
+<li>International Trade (Undergraduate, 2012–2026)</li>
 </ul>
+
 <h3>KDI School of Public Policy and Management</h3>
 <ul class="plain">
-<li>TA, Analysis of Market and Public Policy (Master's)</li>
-<li>TA, Microeconomics I (Master's)</li>
-<li>TA, Introduction to Development Policy (Master's)</li>
+<li>TA, Econometrics (Master's, 2023–2024)</li>
+<li>TA, Introduction to Development Policy (Master's, 2022–2023)</li>
+<li>TA, Microeconomics I (Master's, 2022–2023)</li>
+<li>TA, Analysis of Market and Public Policy (Master's, 2022)</li>
 </ul>
+
 <h3>Guest Lectures, Diplomatic Academy of Vietnam</h3>
 <ul class="plain">
 <li>Econometrics (2022)</li>
 <li>International Business Transactions (2016–2020)</li>
 </ul>
 </section>
+
+<!-- ============ OTHERS ============ -->
 <section id="others">
 <h2>Others</h2>
 <h3>Recent Presentations</h3>
 <ul class="plain">
-<li>18th Korea–China–Japan Joint Conference on Geography, 2026</li>
+<li>18th Korea–China–Japan Joint Conference on Geography, Seoul, 2026</li>
+<li>KER International Conference, Jeju, 2026</li>
 <li>DRUID Summer Conference, Copenhagen, 2026</li>
+<li>World Congress of the Econometric Society, Seoul, 2025</li>
+<li>KER International Conference, Seoul, 2025</li>
 <li>Asia Meeting of the Econometric Society (East and Southeast Asia), 2024</li>
 <li>99th Annual Conference, Western Economic Association International, 2024</li>
 <li>KDIS – World Bank Conference on Fostering Fiscal Sustainability, 2024</li>
 <li>Comparative Analysis of Enterprise Data (CAED) Conference, 2024</li>
 </ul>
 </section>
+
 </main>
+
 <footer>Last updated: December 2026</footer>
+
 </body>
 </html>
